@@ -220,7 +220,11 @@ MonoBehaviour:
   respawnDelay: 2
   maxRespawnCount: -1
   hpDisplayHeightOverride: 2.93
-  idleFrameTimes: []
+  idleFrameTimes:
+  - 0.2
+  - 0.2
+  - 0.2
+  - 0.2
   flyFrameTimes: []
   attack1FrameTimes:
   - 0
