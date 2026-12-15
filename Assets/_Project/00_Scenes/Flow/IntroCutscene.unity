@@ -272,7 +272,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   source: {fileID: 396188494}
-  clip: {fileID: 8300000, guid: a0ff320c4a29d3a419934da7d930cf1a, type: 3}
+  clip: {fileID: 8300000, guid: 161f306a78e62b24689b4c06a033ffd3, type: 3}
 --- !u!82 &396188494
 AudioSource:
   m_ObjectHideFlags: 0
@@ -283,7 +283,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -94629114985631534, guid: 3e193e6aedcd7fb499d79e8f1fddb453, type: 2}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 161f306a78e62b24689b4c06a033ffd3, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
